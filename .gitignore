@@ -1,0 +1,12 @@
+# Only the code, setup scripts and documentation are tracked.
+# Enrolled photos (data), model weights (models), test outputs (results),
+# zips, slides and the environment stay on the computer.
+*
+!.gitignore
+!*.py
+!*.ps1
+!*.bat
+!*.command
+!README.md
+!Reliability Gate report.md
+!Robust FaceNet report.md
